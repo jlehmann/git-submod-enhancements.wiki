@@ -10,6 +10,6 @@ As Dscho put it, submodules are the "neglected ugly duckling" of git. Time to ch
 * Collecting hooks useful for submodules
 * Better support for merging and resolving merge conflicts of submodules
 
-Issues already solved and merged into Junio's Repo:
+*Issues already solved and merged into Junio's Repo:*
 
-* Better output of submodule diffs (since git 1.6.6)
+* since git 1.6.6: Better output of submodule diffs (many thanks to Dscho for writing the core part!)
