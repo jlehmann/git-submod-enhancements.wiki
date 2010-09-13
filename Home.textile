@@ -4,12 +4,11 @@ As Dscho put it, submodules are the "neglected ugly duckling" of git. Time to ch
 
 *Issues still to be tackled in this repo:*
 
-* Show the reason why working directories of submodules are dirty (new/untracked content and/or modified content) in superproject (in progress)
 * Showing that a submodule has a HEAD not on any branch in "git status" (in progress)
 * gitk: Add popup menu for submodules to see the detailed history of changes
 * Check before a push in the superproject that all submodules HEADs are pushed
 * Let stash work recursively on submodules
-* Let checkout & reset work recursively on submodules
+* Let checkout & reset work recursively on submodules (in progress)
 * Let fetch run recursively on submodules
 * git gui: Add submodule menu for adding and fetching submodules
 * Collecting hooks useful for submodules (this may be obsolete when submodules become a first class citizen of git)
@@ -24,3 +23,5 @@ As Dscho put it, submodules are the "neglected ugly duckling" of git. Time to ch
 * Since git 1.7.0:
 ** "git status" and "git diff*" show submodules with untracked or modified files in their work tree as "dirty"
 ** git gui: New popup menu for submodule diffs
+* Expected to appear in git 1.7.1:
+** Show the reason why working directories of submodules are dirty (untracked content and/or modified content) in superproject
