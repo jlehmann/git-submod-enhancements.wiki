@@ -4,8 +4,8 @@ As Dscho put it, submodules are the "neglected ugly duckling" of git. Time to ch
 
 *Issues still to be tackled in this repo:*
 
-* git gui: Add popup menu for submodule diffs (waiting for Shawn to merge it)
-* Showing dirty working directories of submodules in superproject (in progress)
+* git gui: Add popup menu for submodule diffs (Shawn just merged it on Jan 23th 2010)
+* Showing dirty working directories of submodules in superproject (in progress, seems to make it into 1.7.0)
 * Showing that a submodule has a HEAD not on any branch (in progress)
 * gitk: Add popup menu for submodules to see the detailed history of changes
 * Check before a push in the superproject that all submodules HEADs are pushed
