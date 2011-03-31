@@ -16,6 +16,7 @@ As Dscho put it, submodules are the "neglected ugly duckling" of git. Time to ch
 * Better support for displaying merge conflicts of submodules
 * git gui: Add submodule menu for adding and fetching submodules
 * Add an "always-tip" mode
+* Other commands that could benefit from a "--recurse-submodules" option: archive, branch, clean, commit, revert, tag.
 
 *Submodule related bugs to fix*
 
