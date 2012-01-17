@@ -23,6 +23,7 @@ As Dscho put it, submodules are the "neglected ugly duckling" of git. Time to ch
 
 * Cherry picking across submodule creation fails even if the cherry pick doesn't touch any file in the submodules path
 * git submodule add doesn't record the url in .git/config when the submodule path doesn't exist.
+* git rebase --continue won't work if the commit only contains submodule changes.
 
 *Issues already solved and merged into Junio's Repo:*
 
