@@ -12,6 +12,7 @@ As Dscho put it, submodules are the "neglected ugly duckling" of git. Time to ch
 *Issues still to be tackled in this repo*
 
 * Add functionality to move the .git directory of a submodule into the .git/modules directory of the superproject (either by adding a new @git submodule@ command or by providing a script in contrib/)
+* Add configuration options (global, per repo and per submodule) to set the default of @git push --recurse-submodules@
 * Add an option to @git submodule add@ to move the .git directory of a local repository to be added as submodule into the .git/modules directory of the superproject
 * Teach @grep@ the @--recursive@ option
 * Add means to specify which submodules shall be populated on clone (which I'd like to implement by teaching @git fetch@ to create submodule repos in .git/modules, recursive checkout will then do the rest)
