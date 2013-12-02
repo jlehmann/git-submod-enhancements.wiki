@@ -1,5 +1,8 @@
 *Issues already solved and merged into Junio's Repo:*
 
+* Since git 1.8.5:
+** Teach @git mv@ to not only move the gitlink and the work tree but also update core.worktree and the gitfile
+
 * Since git 1.8.4:
 ** Most subcommands of @git submodule@ now work from subdirectories of the work tree too
 ** The user can specify a custom command in the @submodule.<name>.update@ setting by prepending a '!'
