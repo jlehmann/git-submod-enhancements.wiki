@@ -17,4 +17,8 @@ Please mail me if you find another problem so we can take care of it (patches ar
 
 *How to test it*
 
-Just check out the [[recusive_submodule_update|https://github.com/jlehmann/git-submod-enhancements/tree/recursive_submodule_checkout]] and put a "return 1" in the first line of submodule_needs_update() in submodule.c in a commit on top of it (this enables unconditional recursive checkout and will be needed until the configuration options are implemented and mature enough; but currently it breaks quite some tests).
+First, check out the [[recusive_submodule_checkout|https://github.com/jlehmann/git-submod-enhancements/tree/recursive_submodule_checkout]] branch. Then either
+
+* Use the @--recurse-submodules@ option with the commands that already learned it.
+
+* Put a "return 1" in the first line of submodule_needs_update() in submodule.c in a commit on top of it (this enables unconditional recursive checkout and will be needed until the configuration options are implemented and mature enough; but currently it breaks quite some tests).
