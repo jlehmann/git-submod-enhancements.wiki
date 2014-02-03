@@ -21,4 +21,4 @@ First, check out the [[recusive_submodule_checkout|https://github.com/jlehmann/g
 
 * Use the @--recurse-submodules@ option with the commands that already learned it.
 
-* Put a "return 1" in the first line of submodule_needs_update() in submodule.c in a commit on top of it (this enables unconditional recursive checkout and will be needed until the configuration options are implemented and mature enough; but currently it breaks quite some tests).
+* Put a "return 1" in the first line of submodule_needs_update() in submodule.c in a commit on top of it (this enables unconditional recursive checkout and will be needed until the configuration options are implemented and mature enough; but it breaks quite some tests).
