@@ -6,6 +6,7 @@ As Dscho put it, submodules are the "neglected ugly duckling" of git. Time to ch
 
 * [[Recursive submodule checkout]]: teach all work tree manipulating commands to update the submodule work trees according to the commit recorded in the superproject.
 * Teach @git fetch@ to also fetch commits for submodule not currently in the work tree into .git/modules/<name>
+* @git commit@ and @git status@ handle staged submodules regardless of their ignore configuration
 
 *Issues still to be tackled*
 
@@ -34,5 +35,7 @@ In the long run, git-submodule.sh should be converted to a rather simple wrapper
 * @git submodule add@ doesn't record the URL in .git/config when the submodule path doesn't exist
 * @git submodule add@ happily stages any unstaged modifications of the .gitmodules file together with the new section while it should error out telling the user to stash them (at least unless it attempts the 3-way merge described in the "Issues still to be tackled" paragraph)
 * E.g. @git log <submodule>/@ and @git diff <rev> <submodule>/@ do not produce any output while dropping the '/' at the end makes them work as expected.
+* @git commit@ does not honour the diff.ignoreSubmodules setting
+* @git add@ does not honour the submodule.<name>.ignore settings
 
 *[[Issues already solved and merged into Junio's Repo|history]]*
