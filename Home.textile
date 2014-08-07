@@ -47,7 +47,7 @@ Idea for an solution: We can reference a commit in the submodule by a branchname
 
 E.g.: @parent/heads/next@ in the submodule could be a way to refer to the commit referenced by @refs/heads/next:path/to/submodule@ in the superproject. So in the submodule a user could say
 
-   @git checkout --recurse-submodules parent/heads/next@
+<pre><code>git checkout --recurse-submodules parent/heads/next</code></pre>
 
 The idea goes so far that the module completely behaves as if this was a
 local ref. That means @git gc@ also does not prune commits referenced
@@ -55,6 +55,6 @@ in this way.
 
 This way most users (as long as they do not want to push their work) do not need extra branches for working in the submodule.
 
-For more information please see the email Thread: http://marc.info/?l=git&m=140736912302842
+For more information please see the email Thread: "http://marc.info/?l=git&m=140736912302842":http://marc.info/?l=git&m=140736912302842
 
 *[[Issues already solved and merged into Junio's Repo|history]]*
