@@ -39,7 +39,7 @@ h2. Submodule related bugs to fix
 
 h2. Ideas
 
-h3. submodule awareness for branchnames
+h3. Dynamic superproject refs in submodules
 
 The problem: People are annoyed by the fact that they need to create a branch in the submodule and the superproject.
 
