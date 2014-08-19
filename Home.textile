@@ -65,14 +65,14 @@ have also forked the submodules at the same time. They are specified
 with relative paths. Now you want to propagate the remotes into you
 submodule. So when someone does a
 
-	git checkout -t fork/some-branch
+<pre><code>git checkout -t fork/some-branch</code></pre>
 
 The default remote for submodules is automatically propagated from the
 superproject.
 
 So when someone does a
 
-	git submodule init submodule
+<pre><code>git submodule init submodule</code></pre>
 
 afterwards the submodules have remotes with the same names as the
 superproject.
