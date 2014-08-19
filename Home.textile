@@ -55,27 +55,21 @@ This way users (as long as they do not want to push their work) do not need extr
 
 For more information please see the email thread: "http://marc.info/?l=git&m=140736912302842":http://marc.info/?l=git&m=140736912302842
 
-h3. Propagate all remote names for relative submodules
+h3. Add --with-remote <remote> switch to submodule update
 
 *User story*:
 
-In a typical forking workflow you have have at least two remotes: One
+In a typical triangular workflow you have have at least two remotes: One
 for upstream and one for your fork where you push to. Now lets say you
 have also forked the submodules at the same time. They are specified
-with relative paths. Now you want to propagate the remotes into you
-submodule. So when someone does a
+with relative paths. Now you want to specify the remote which should be
+used for the initial clone. Here we want to add a --with-remote=<remote>
+commandline switch.
 
-<pre><code>git checkout -t fork/some-branch</code></pre>
+It can then be used with init or update:
 
-The default remote for submodules is automatically propagated from the
-superproject.
-
-So when someone does a
-
-<pre><code>git submodule init submodule</code></pre>
-
-afterwards the submodules have remotes with the same names as the
-superproject.
+<pre><code>git submodule init --with-remote</code></pre>
+<pre><code>git submodule update --with-remote</code></pre>
 
 From email thread: "http://marc.info/?l=git&m=140839532500541&w=2":http://marc.info/?l=git&m=140839532500541&w=2
 
