@@ -55,4 +55,47 @@ This way users (as long as they do not want to push their work) do not need extr
 
 For more information please see the email thread: "http://marc.info/?l=git&m=140736912302842":http://marc.info/?l=git&m=140736912302842
 
+h3. Propagate all remote names for relative submodules
+
+*User story*:
+
+In a typical forking workflow you have have at least two remotes: One
+for upstream and one for your fork where you push to. Now lets say you
+have also forked the submodules at the same time. They are specified
+with relative paths. Now you want to propagate the remotes into you
+submodule. So when someone does a
+
+	git checkout -t fork/some-branch
+
+The default remote for submodules is automatically propagated from the
+superproject.
+
+So when someone does a
+
+	git submodule init submodule
+
+afterwards the submodules have remotes with the same names as the
+superproject.
+
+From email thread: "http://marc.info/?l=git&m=140839532500541&w=2":http://marc.info/?l=git&m=140839532500541&w=2
+
+h3. Special ref overriding .gitmodules values
+
+When forking projects with submodules we need a way to override settings
+(like the origin url) just for the fork. These settings should not be
+merged upstream. E.g. you forked a project and want to modify one
+submodule. You then fork that and need a way to specify the new url just
+for that submodule and just for your remote. That applies to relative
+and absolute urls, since you most likely still want all other submodules
+from the upstream location and just the one you modified from your
+location.
+
+This is one special ref e.g. (as Jonathan suggested): refs/meta/git
+
+Using a special ref provides with the possibility to share those
+changes, but at the same time when merging the changes into upstream they
+would disappear.
+
+From email thread: "http://marc.info/?l=git&m=140839532500541&w=2":http://marc.info/?l=git&m=140839532500541&w=2
+
 *[[Issues already solved and merged into Junio's Repo|history]]*
