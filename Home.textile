@@ -26,6 +26,7 @@ h2. Issues still to be tackled
 * @git status@ should call @git diff --submodule --ignore-submodules=dirty@ instead of @git submodule summary@ for providing a submodule summary when configured to do so.
 * Other commands that could benefit from a @--recurse-submodules@ option: @archive@, @branch@, @clean@, @commit@, @revert@, @tag@.
 * To enable history rewriting @git filter-branch@ could write a list of rewritten commits which can then be used to update submodule commits in a superproject.
+* Much more documentation: E.g. update description in Documentation/user-manual.txt, Extend the pro-git book, Write blog posts, ...
 
 In the long run, git-submodule.sh should be converted to a rather simple wrapper script around core Git functionality, as more and more of that is implemented in the git core. For that we need extensive submodule update tests. Johan Herland has "started a collection":http://thread.gmane.org/gmane.comp.version-control.git/246312 .
 
