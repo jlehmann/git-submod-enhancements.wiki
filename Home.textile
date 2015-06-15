@@ -7,7 +7,12 @@ h2. Issues currently being worked on
 * Add a configuration API for submodules for easy and fast lookup of configruation values from .gitmodules in revisions and work-tree ("branch on github":https://github.com/hvoigt/git/commits/hv/parse_commit_gitmodules )
 * [[Recursive submodule checkout]]: teach all work tree manipulating commands to update the submodule work trees according to the commit recorded in the superproject. ("branch on github":https://github.com/jlehmann/git-submod-enhancements/tree/recursive_submodule_checkout )
 * _Waiting for config API:_ Teach @git fetch@ to also "fetch commits for submodule":https://github.com/hvoigt/git/wiki/submodule-fetch-config not currently in the work tree into .git/modules/<name> ("branch on github":https://github.com/hvoigt/git/commits/hv/fetch-submodules-recursive ).
+
+h2. Issues started but stalled
+
 * _Stalled:_ @git commit@ and @git status@ handle staged submodules regardless of their ignore configuration ("thread on mailinglist":http://article.gmane.org/gmane.comp.version-control.git/238827 )
+* _Stalled:_ Add recurse submodule functionality to @git archive@ ("thread on mailinglist":http://article.gmane.org/gmane.comp.version-control.git/238367 )
+* _Stalled:_ Teach @grep@ the @--recursive@ option ("thread on mailinglist":http://article.gmane.org/gmane.comp.version-control.git/157599)
 
 h2. Issues still to be tackled
 
@@ -17,7 +22,6 @@ h2. Issues still to be tackled
 * Add configuration options (global, per repo and per submodule) to set the default of @git push --recurse-submodules@
 * Add a tutorial explaining the different use cases and the configuration settings which suit them.
 * Add an option to @git submodule add@ to move the .git directory of a local repository to be added as submodule into the .git/modules directory of the superproject
-* Teach @grep@ the @--recursive@ option
 * Add means to specify which submodules shall be populated on clone (which I'd like to implement by teaching @git fetch@ to create submodule repos in .git/modules, recursive checkout will then do the rest)
 * Showing that a submodule has a HEAD not on any branch in the @git status@ of the superproject
 * @gitk@: Add popup menu for submodules to see the detailed history of changes
