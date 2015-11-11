@@ -8,14 +8,12 @@ The started but stalled issues are also a good place to dive in, since they alre
 
 h2. Issues currently being worked on
 
-* Add a configuration API for submodules for easy and fast lookup of configruation values from .gitmodules in revisions and work-tree ("branch on github":https://github.com/hvoigt/git/commits/hv/parse_commit_gitmodules )
 * [[Recursive submodule checkout]]: teach all work tree manipulating commands to update the submodule work trees according to the commit recorded in the superproject. ("branch on github":https://github.com/jlehmann/git-submod-enhancements/tree/recursive_submodule_checkout )
-* _Waiting for config API:_ Teach @git fetch@ to also "fetch commits for submodule":https://github.com/hvoigt/git/wiki/submodule-fetch-config not currently in the work tree into .git/modules/<name> ("branch on github":https://github.com/hvoigt/git/commits/hv/fetch-submodules-recursive ).
+* Teach @git fetch@ to also "fetch commits for submodule":https://github.com/hvoigt/git/wiki/submodule-fetch-config not currently in the work tree into .git/modules/<name> ("branch on github":https://github.com/hvoigt/git/commits/hv/fetch-submodules-recursive ).
 * Submodule "support for rev-parse":https://github.com/hvoigt/git/pull/1 by "Phil Hord":https://github.com/phord
 
 h2. Issues started but stalled
 
-* _Stalled:_ @git commit@ and @git status@ handle staged submodules regardless of their ignore configuration ("thread on mailinglist":http://article.gmane.org/gmane.comp.version-control.git/238827 )
 * _Stalled:_ Add recurse submodule functionality to @git archive@ ("thread on mailinglist":http://article.gmane.org/gmane.comp.version-control.git/238367 )
 * _Stalled:_ Teach @grep@ the @--recursive@ option ("thread on mailinglist":http://article.gmane.org/gmane.comp.version-control.git/157599)
 
