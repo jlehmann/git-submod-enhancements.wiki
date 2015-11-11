@@ -1,5 +1,11 @@
 *Issues already solved and merged into Junio's Repo:*
 
+* Since git 2.4.0:
+** @git gui@ has a "Recursively clone submodules too" button when cloning a repository which defaults to true
+* Since git 2.1.0:
+** @git gui@ and @gitk@ show and commit staged submodule changed regardless of the current ignore setting
+* Since git 2.0.1:
+** @git status@ and @git commit@ show and commit staged submodule changed regardless of the current ignore setting
 * Since git 1.8.5:
 ** Teach @git mv@ to not only move the gitlink and the work tree but also update core.worktree and the gitfile
 * Since git 1.8.4:
